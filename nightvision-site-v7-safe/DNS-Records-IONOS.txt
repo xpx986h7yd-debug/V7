@@ -1,0 +1,2 @@
+SPF (TXT) @ : "v=spf1 include:_spf.perfora.net include:_spf.kundenserver.de ~all"
+DMARC (TXT) _dmarc : "v=DMARC1; p=none; rua=mailto:dmarc@nightvisionclub.com; fo=1"
